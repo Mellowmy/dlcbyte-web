@@ -2,13 +2,15 @@
 
 ## Photos
 
-## Text
-- [ ] ACTUAL_1
-- [ ] ACTUAL_2
-- [ ] ACTUAL_3
-- [ ] OBJECTIVE_1
-- [ ] OBJECTIVE_2
-- [ ] OBJECTIVE_3
-- [ ] TARGET_1
-- [ ] TARGET_2
-- [ ] TARGET_3
+## Text (Done)
+
+* \[ ] ACTUAL\_1
+* \[ ] ACTUAL\_2
+* \[ ] ACTUAL\_3
+* \[ ] OBJECTIVE\_1
+* \[ ] OBJECTIVE\_2
+* \[ ] OBJECTIVE\_3
+* \[ ] TARGET\_1
+* \[ ] TARGET\_2
+* \[ ] TARGET\_3
+
