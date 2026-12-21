@@ -1,26 +1,14 @@
 # todolist
 
 ## Photos
-# - [ ] whatsapp-insights.jpg
-# - [ ] whatsapp-profile.jpg
 
 ## Text
 - [ ] ACTUAL_1
 - [ ] ACTUAL_2
 - [ ] ACTUAL_3
-- [ ] CAPTION_INSTAGRAM_INSIGHTS
-- [ ] CAPTION_INSTAGRAM_PROFILE
-# - [ ] CAPTION_POST_HARD_SELL
-# - [ ] CAPTION_POST_SOFT_SELL
-# - [ ] CAPTION_POST_TEASER
-- [ ] CAPTION_TIKTOK_INSIGHTS
-- [ ] CAPTION_TIKTOK_PROFILE
-# - [ ] CAPTION_WHATSAPP_INSIGHTS
-# - [ ] CAPTION_WHATSAPP_PROFILE
 - [ ] OBJECTIVE_1
 - [ ] OBJECTIVE_2
 - [ ] OBJECTIVE_3
 - [ ] TARGET_1
 - [ ] TARGET_2
 - [ ] TARGET_3
-# - [ ] TEASER_DETAILS
