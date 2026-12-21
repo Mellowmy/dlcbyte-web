@@ -1,0 +1,110 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.env
+*.venv
+*.pytest_cache/
+*.tox/
+*.nox/
+*.coverage
+*.hypothesis/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# Ruby
+*.gem
+*.bundle/
+log/
+tmp/
+coverage/
+*.rbc
+config.ru
+
+# JavaScript
+*.log
+*.lock
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux
+*~
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+
+# IntelliJ
+out/
+*.iml
+
+# JetBrains
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+*.log
+*.out
+*.pid
+
+# History Files
+
+# Shell history
+*.bash_history
+*.zsh_history
+*.fish_history
+*.history
+.history
+*.ash_history
+*.csh_history
+*.ksh_history
+*.tcsh_history
+
+# Editor history
+*._history
+.vscode/history/
+.idea/history/
+
+# System specific history
+*.rhistory
+*.sqlite_history
