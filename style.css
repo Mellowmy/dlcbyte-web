@@ -182,6 +182,21 @@ section {
   object-fit: contain; /* shows the whole screenshot */
 }
 
+.photo.doc:has(img) {
+  aspect-ratio: auto;
+  background: none;
+}
+
+.photo.doc:has(img) span {
+  display: none;
+}
+
+.photo.doc:has(img) img {
+  position: static;
+  display: block;
+  height: auto;
+}
+
 .cut {
   aspect-ratio: 1;
   clip-path: polygon(0 0, 100% 14%, 100% 100%, 0 100%);
@@ -302,7 +317,7 @@ figcaption {
 
 .steps {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
   margin-bottom: 28px;
 }
@@ -391,4 +406,9 @@ footer {
   .stats div:nth-child(3) {
     border-left: 0;
   }
+}
+
+/* Keeps the sales report screenshot at a readable size */
+.report {
+  max-width: 520px;
 }
